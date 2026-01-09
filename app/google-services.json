@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473609956962",
+    "project_id": "studentconnectapp-57aea",
+    "storage_bucket": "studentconnectapp-57aea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473609956962:android:fc30882d0df75bbe66eb3b",
+        "android_client_info": {
+          "package_name": "com.example.studentconnectapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKPce4c6DBzDzcdbm0rI4Yc1OhdgSAm64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
